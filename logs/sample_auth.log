@@ -1,0 +1,89 @@
+May  1 07:59:58 server sshd[1000]: Server listening on 0.0.0.0 port 22.
+May  1 07:59:58 server sshd[1000]: Server listening on :: port 22.
+May  1 08:00:12 server sshd[1005]: Connection from 192.168.1.10 port 53412 on 192.168.1.5 port 22
+May  1 08:00:13 server sshd[1005]: Accepted password for alice from 192.168.1.10 port 53412 ssh2
+May  1 08:00:13 server sshd[1005]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+May  1 08:05:22 server sshd[1005]: pam_unix(sshd:session): session closed for user alice
+May  1 08:06:11 server sshd[1012]: Failed password for invalid user admin from 203.0.113.5 port 42111 ssh2
+May  1 08:06:12 server sshd[1012]: Failed password for invalid user admin from 203.0.113.5 port 42111 ssh2
+May  1 08:06:14 server sshd[1012]: Failed password for invalid user admin from 203.0.113.5 port 42111 ssh2
+May  1 08:06:15 server sshd[1012]: Connection closed by invalid user admin 203.0.113.5 port 42111 [preauth]
+May  1 08:07:01 server sshd[1018]: Invalid user test from 198.51.100.44 port 50122
+May  1 08:07:02 server sshd[1018]: Failed password for invalid user test from 198.51.100.44 port 50122 ssh2
+May  1 08:07:04 server sshd[1018]: Failed password for invalid user guest from 198.51.100.44 port 50122 ssh2
+May  1 08:07:06 server sshd[1018]: Connection closed by invalid user guest 198.51.100.44 port 50122 [preauth]
+May  1 08:10:45 server sshd[1025]: Accepted publickey for bob from 10.0.0.22 port 60211 ssh2: RSA SHA256:xyz123
+May  1 08:10:45 server sshd[1025]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+May  1 08:15:11 server sshd[1025]: pam_unix(sshd:session): session closed for user bob
+May  1 08:16:22 server sshd[1032]: Failed password for root from 185.220.101.1 port 39821 ssh2
+May  1 08:16:23 server sshd[1032]: Failed password for root from 185.220.101.1 port 39821 ssh2
+May  1 08:16:25 server sshd[1032]: Failed password for root from 185.220.101.1 port 39821 ssh2
+May  1 08:16:27 server sshd[1032]: error: maximum authentication attempts exceeded for root from 185.220.101.1 port 39821 ssh2 [preauth]
+May  1 08:20:02 server sshd[1040]: Connection from 45.33.32.10 port 52344 on 192.168.1.5 port 22
+May  1 08:20:03 server sshd[1040]: Did not receive identification string from 45.33.32.10 port 52344
+May  1 08:21:14 server sshd[1048]: Invalid user oracle from 91.134.14.77 port 40211
+May  1 08:21:15 server sshd[1048]: Failed password for invalid user oracle from 91.134.14.77 port 40211 ssh2
+May  1 08:22:33 server sshd[1055]: Accepted password for charlie from 172.16.0.5 port 49822 ssh2
+May  1 08:22:33 server sshd[1055]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+May  1 08:25:10 server sshd[1055]: pam_unix(sshd:session): session closed for user charlie
+May  1 08:26:55 server sshd[1063]: reverse mapping checking getaddrinfo for 77.88.5.201 failed - POSSIBLE BREAK-IN ATTEMPT!
+May  1 08:26:56 server sshd[1063]: Failed password for invalid user postgres from 77.88.5.201 port 44321 ssh2
+May  1 08:28:44 server sshd[1070]: Accepted publickey for deploy from 203.0.113.88 port 60001 ssh2: ED25519 SHA256:def456
+May  1 08:28:44 server sshd[1070]: pam_unix(sshd:session): session opened for user deploy(uid=1004) by (uid=0)
+May  1 08:30:02 server sshd[1070]: Received disconnect from 203.0.113.88 port 60001:11: disconnected by user
+May  1 08:30:02 server sshd[1070]: pam_unix(sshd:session): session closed for user deploy
+May  1 08:31:10 server sshd[1080]: Failed password for invalid user ubuntu from 198.51.100.50 port 51111 ssh2
+May  1 08:31:11 server sshd[1080]: Failed password for invalid user ubuntu from 198.51.100.50 port 51111 ssh2
+May  1 08:31:13 server sshd[1080]: Connection closed by invalid user ubuntu 198.51.100.50 port 51111 [preauth]
+May  1 08:33:20 server sshd[1088]: Accepted password for alice from 192.168.1.10 port 50002 ssh2
+May  1 08:33:20 server sshd[1088]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+May  1 08:35:55 server sshd[1088]: pam_unix(sshd:session): session closed for user alice
+May  1 08:37:41 server sshd[1095]: Failed password for root from 203.0.113.200 port 45555 ssh2
+May  1 08:37:42 server sshd[1095]: Failed password for root from 203.0.113.200 port 45555 ssh2
+May  1 08:37:44 server sshd[1095]: Failed password for root from 203.0.113.200 port 45555 ssh2
+May  1 08:37:45 server sshd[1095]: Connection closed by authenticating user root 203.0.113.200 port 45555 [preauth]
+May  1 08:40:01 server sshd[1102]: Connection from 10.0.0.15 port 52000 on 192.168.1.5 port 22
+May  1 08:40:02 server sshd[1102]: Accepted publickey for bob from 10.0.0.15 port 52000 ssh2: RSA SHA256:aaa111
+May  1 08:40:02 server sshd[1102]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+May  1 08:42:33 server sshd[1102]: pam_unix(sshd:session): session closed for user bob
+May  1 08:44:10 server sshd[1110]: Invalid user mysql from 192.0.2.33 port 49999
+May  1 08:44:11 server sshd[1110]: Failed password for invalid user mysql from 192.0.2.33 port 49999 ssh2
+May  1 08:45:55 server sshd[1118]: Failed password for invalid user user from 185.220.101.22 port 43333 ssh2
+May  1 08:45:56 server sshd[1118]: Failed password for invalid user user from 185.220.101.22 port 43333 ssh2
+May  1 08:45:58 server sshd[1118]: error: maximum authentication attempts exceeded for invalid user user from 185.220.101.22 port 43333 ssh2 [preauth]
+May  1 08:47:12 server sshd[1125]: Accepted password for dave from 172.16.0.9 port 47777 ssh2
+May  1 08:47:12 server sshd[1125]: pam_unix(sshd:session): session opened for user dave(uid=1005) by (uid=0)
+May  1 08:49:20 server sshd[1125]: pam_unix(sshd:session): session closed for user dave
+May  1 08:50:31 server sshd[1133]: Did not receive identification string from 203.0.113.77 port 55555
+May  1 08:52:44 server sshd[1140]: Accepted publickey for deploy from 203.0.113.88 port 61000 ssh2: ED25519 SHA256:def456
+May  1 08:52:44 server sshd[1140]: pam_unix(sshd:session): session opened for user deploy(uid=1004) by (uid=0)
+May  1 08:55:00 server sshd[1140]: pam_unix(sshd:session): session closed for user deploy
+May  1 08:57:11 server sshd[1148]: Failed password for root from 45.55.66.77 port 40111 ssh2
+May  1 08:57:12 server sshd[1148]: Failed password for root from 45.55.66.77 port 40111 ssh2
+May  1 08:57:14 server sshd[1148]: Connection closed by authenticating user root 45.55.66.77 port 40111 [preauth]
+May  1 08:59:59 server sshd[1155]: Accepted password for alice from 192.168.1.10 port 51222 ssh2
+May  1 08:59:59 server sshd[1155]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+May  1 09:02:00 server sshd[1155]: pam_unix(sshd:session): session closed for user alice
+May  1 09:05:10 server sshd[1162]: Invalid user ftp from 203.0.113.90 port 44444
+May  1 09:05:11 server sshd[1162]: Failed password for invalid user ftp from 203.0.113.90 port 44444 ssh2
+May  1 09:06:22 server sshd[1170]: Connection from 198.51.100.12 port 52222 on 192.168.1.5 port 22
+May  1 09:06:23 server sshd[1170]: Did not receive identification string from 198.51.100.12 port 52222
+May  1 09:07:44 server sshd[1178]: Accepted publickey for bob from 10.0.0.22 port 53000 ssh2: RSA SHA256:xyz123
+May  1 09:07:44 server sshd[1178]: pam_unix(sshd:session): session opened for user bob(uid=1002) by (uid=0)
+May  1 09:10:01 server sshd[1178]: pam_unix(sshd:session): session closed for user bob
+May  1 09:12:55 server sshd[1185]: Failed password for invalid user nagios from 77.88.5.55 port 45555 ssh2
+May  1 09:12:56 server sshd[1185]: Connection closed by invalid user nagios 77.88.5.55 port 45555 [preauth]
+May  1 09:15:33 server sshd[1192]: Accepted password for charlie from 172.16.0.5 port 49900 ssh2
+May  1 09:15:33 server sshd[1192]: pam_unix(sshd:session): session opened for user charlie(uid=1003) by (uid=0)
+May  1 09:18:10 server sshd[1192]: pam_unix(sshd:session): session closed for user charlie
+May  1 09:20:44 server sshd[1200]: Failed password for root from 185.220.101.99 port 48888 ssh2
+May  1 09:20:45 server sshd[1200]: Failed password for root from 185.220.101.99 port 48888 ssh2
+May  1 09:20:47 server sshd[1200]: error: maximum authentication attempts exceeded for root from 185.220.101.99 port 48888 ssh2 [preauth]
+May  1 09:22:11 server sshd[1208]: Accepted publickey for deploy from 203.0.113.88 port 62000 ssh2: ED25519 SHA256:def456
+May  1 09:22:11 server sshd[1208]: pam_unix(sshd:session): session opened for user deploy(uid=1004) by (uid=0)
+May  1 09:25:00 server sshd[1208]: pam_unix(sshd:session): session closed for user deploy
+May  1 09:27:45 server sshd[1215]: Invalid user git from 192.0.2.77 port 47777
+May  1 09:27:46 server sshd[1215]: Failed password for invalid user git from 192.0.2.77 port 47777 ssh2
+May  1 09:30:00 server sshd[1222]: Accepted password for alice from 192.168.1.10 port 53333 ssh2
+May  1 09:30:00 server sshd[1222]: pam_unix(sshd:session): session opened for user alice(uid=1001) by (uid=0)
+May  1 09:32:20 server sshd[1222]: pam_unix(sshd:session): session closed for user alice
